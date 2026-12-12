@@ -1,0 +1,6 @@
+node_modules/
+npm-debug.log
+store/
+*.log
+history-*.json
+results/

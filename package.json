@@ -1,0 +1,21 @@
+{
+  "name": "nuclearnet-jepsen",
+  "version": "0.1.0",
+  "description": "Jepsen-style test harness for NUClearNet.js",
+  "main": "harness/runner.js",
+  "scripts": {
+    "test": "node harness/runner.js",
+    "harness": "node harness/runner.js",
+    "install-sut": "npm install nuclearnet.js@github:Fastcode/NUClearNet.js"
+  },
+  "keywords": ["jepsen", "nuclearnet", "testing", "distributed"],
+  "author": "Kip Hamiltons",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "nuclearnet.js": "github:Fastcode/NUClearNet.js#4bdb008812f63ed54e0bf27bb8be02d85e9046ec"
+  },
+  "engines": {
+    "node": ">=14"
+  }
+}
